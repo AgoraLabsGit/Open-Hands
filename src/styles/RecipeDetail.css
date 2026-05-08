@@ -1,0 +1,150 @@
+.recipe-detail .page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.recipe-detail-card {
+  max-width: 800px;
+}
+
+.recipe-header-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.recipe-detail-card .recipe-title {
+  font-size: 2rem;
+  color: var(--color-secondary);
+}
+
+.recipe-detail-card .match-indicator {
+  flex-shrink: 0;
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.recipe-detail-card .match-indicator.perfect {
+  background: var(--color-success);
+  color: white;
+}
+
+.recipe-detail-card .match-indicator.partial {
+  background: var(--color-warning);
+  color: white;
+}
+
+.recipe-detail-card .match-indicator.low {
+  background: var(--color-border);
+  color: var(--color-text-muted);
+}
+
+.recipe-detail-card .recipe-description {
+  font-size: 1.1rem;
+  color: var(--color-text-muted);
+  margin-bottom: 1rem;
+}
+
+.recipe-detail-card .recipe-meta {
+  display: flex;
+  gap: 1.5rem;
+  color: var(--color-text-muted);
+  margin-bottom: 1rem;
+}
+
+.recipe-detail-card .recipe-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.recipe-content {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 2rem;
+}
+
+.ingredients-section h2,
+.instructions-section h2 {
+  font-size: 1.25rem;
+  color: var(--color-secondary);
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--color-border);
+}
+
+.ingredients-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.ingredients-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem;
+  border-radius: var(--radius-sm);
+  background: var(--color-bg);
+}
+
+.ingredients-list li.in-pantry {
+  border-left: 3px solid var(--color-success);
+}
+
+.ingredients-list li.missing {
+  border-left: 3px solid var(--color-warning);
+}
+
+.ingredients-list .ingredient-name {
+  flex: 1;
+  text-transform: capitalize;
+  font-weight: 500;
+}
+
+.ingredients-list .ingredient-qty {
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+
+.ingredients-list .check {
+  color: var(--color-success);
+  font-weight: 600;
+}
+
+.missing-alert {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  background: rgba(255, 170, 0, 0.1);
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  color: var(--color-warning);
+}
+
+.instructions-text {
+  white-space: pre-wrap;
+  line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+  .recipe-content {
+    grid-template-columns: 1fr;
+  }
+  
+  .recipe-header-section {
+    flex-direction: column;
+  gap: 0.5rem;
+  }
+}

@@ -1,0 +1,118 @@
+.recipe-form {
+  max-width: 800px;
+}
+
+.form-section {
+  margin-bottom: 2rem;
+}
+
+.form-section h2 {
+  font-size: 1.25rem;
+  color: var(--color-secondary);
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.form-section .input-group {
+  margin-bottom: 1rem;
+}
+
+.textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.ingredients-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.ingredient-row {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-end;
+}
+
+.ingredient-row .input-group {
+  margin-bottom: 0;
+}
+
+.ingredient-row .input-group.flex-2 {
+  flex: 2;
+}
+
+.tags-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.tag-group label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 0.75rem;
+}
+
+.tag-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tag-btn {
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+  border: 2px solid var(--color-border);
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--color-text-muted);
+  transition: var(--transition);
+}
+
+.tag-btn:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.tag-btn.active {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: white;
+}
+
+.form-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--color-border);
+}
+
+@media (max-width: 640px) {
+  .ingredient-row {
+    flex-wrap: wrap;
+  }
+  
+  .ingredient-row .input-group,
+  .ingredient-row .input-group.flex-2 {
+    flex: 1 1 100%;
+  }
+  
+  .ingredient-row .input-group:first-child {
+    flex: 1 1 100%;
+  }
+  
+  .ingredient-row button {
+    flex-shrink: 0;
+  }
+  
+  .form-actions {
+    flex-direction: column;
+  }
+  
+  .form-actions button {
+    width: 100%;
+  }
+}

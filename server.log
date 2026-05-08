@@ -1,0 +1,10 @@
+nohup: ignoring input
+
+> recipe-app@1.0.0 dev
+> vite
+
+
+  VITE v8.0.11  ready in 165 ms
+
+  ➜  Local:   http://localhost:12000/
+  ➜  Network: http://10.2.13.142:12000/
